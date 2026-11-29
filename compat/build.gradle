@@ -1,0 +1,19 @@
+apply plugin: 'com.android.library'
+
+// Local replacements for jcenter-only libraries that are no longer downloadable:
+// colorseekbar, signature-view, androidwm-light, aspectratio.
+android {
+    compileSdk 33
+    defaultConfig {
+        minSdkVersion 21
+        targetSdkVersion 30
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+
+dependencies {
+    implementation 'androidx.core:core:1.6.0'
+}
