@@ -1,6 +1,7 @@
 plugins {
     id 'com.android.application'
-    id 'com.onesignal.androidsdk.onesignal-gradle-plugin'
+    // OneSignal gradle plugin removed: it re-aligned androidx.work to 2.12 (needs AGP 8.6+).
+    // The OneSignal SDK itself is still included below.
 }
 
 android {
